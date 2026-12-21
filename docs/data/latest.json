@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "id": "20261220T074216859119-50555120155-1",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T07:42:16+08:00",
+  "id": "20261221T080802731493-50698768927-1",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:08:02+08:00",
   "jobs": [
     {
       "id": "web:d68a77b5d191011b",
@@ -38,9 +38,9 @@
         "url": "https://cn.linkedin.com/jobs/view/%E5%8F%AF%E9%9D%A0%E6%80%A7%E5%AE%9E%E4%B9%A0%E7%94%9F-at-beijing-tongfang-microelectronics-company-4481409565",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 65,
       "reasons": [
         "北京岗位",
@@ -120,9 +120,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=20991&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：工艺 / 测试",
@@ -200,9 +200,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=21366&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：刻蚀 / 工艺",
@@ -283,9 +283,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=21368&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：工艺",
@@ -344,9 +344,9 @@
         "url": "https://cn.linkedin.com/jobs/view/ai%E6%96%B0%E6%9D%90%E6%96%99%E8%AE%BE%E8%AE%A1%E5%B7%A5%E7%A8%8B%E5%B8%88%EF%BC%88%E5%AE%9E%E4%B9%A0%EF%BC%89-at-%E5%8C%97%E4%BA%AC%E6%B1%BD%E8%BD%A6%E7%A0%94%E7%A9%B6%E6%80%BB%E9%99%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4483402600",
         "excerpt": "HTTP 404：无法实时核实",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 100,
       "reasons": [
         "北京岗位",
@@ -433,9 +433,9 @@
         "url": "https://career.mercedes-benz.com.cn/recruiting/company/13687/job/219928/job-detail",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 85,
       "reasons": [
         "北京岗位",
@@ -595,9 +595,9 @@
         "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/ShanghaiCHN/-Customer-Engineer-Intern-_R2625965",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 65,
       "reasons": [
         "北京岗位",
@@ -653,9 +653,9 @@
         "url": "https://m.yupao.com/y/389813681.html",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 65,
       "reasons": [
         "北京岗位",
@@ -737,9 +737,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=20993&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：测试",
@@ -821,9 +821,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=21364&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：镀膜",
@@ -879,9 +879,9 @@
         "url": "https://www.zhaopin.com/zhaopin/851bacaed13b41eb83e71c356b03f985/",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "北京岗位"
@@ -935,9 +935,9 @@
         "url": "https://career.hebut.edu.cn/correcruit/content/id/80926.html",
         "excerpt": "HTTP 403：无法实时核实",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "北京岗位"
@@ -1015,9 +1015,9 @@
         "url": "https://www.focuslight.com/vacancy_details?post_id=20989&lang=cn",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 30,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -1070,9 +1070,9 @@
         "url": "https://www.shixiseng.com/intern/inn_cp2b76aql4xb",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 85,
       "reasons": [
         "北京岗位",
@@ -1123,9 +1123,9 @@
         "url": "https://www.lixiang.com/employ/detail/20617.html",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 85,
       "reasons": [
         "北京岗位",
@@ -1206,9 +1206,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/XMLNAME-2027-Intern---Field-Quality-Engineer-Intern_R-10065018",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "岗位方向：quality",
@@ -1259,9 +1259,9 @@
         "url": "https://www.deizao.net/index/index/shixixq/jobid/294837",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "北京岗位"
@@ -1311,9 +1311,9 @@
         "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7657025805281200420/detail",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "北京岗位"
@@ -1365,9 +1365,9 @@
         "url": "https://www.deizao.net/index/index/shixixq/jobid/294081",
         "excerpt": "页面可读，但未取得足以确认开放 / 关闭的职位级证据；搜索摘要不算开放证明。",
         "method": "web-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 50,
       "reasons": [
         "北京岗位"
@@ -1447,9 +1447,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Firmware-and-Development-Tools-Intern_JR0287536",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 40,
       "reasons": [
         "北京岗位",
@@ -1537,9 +1537,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-GPU-Arch-Perf-Optimization-Intern_JR0287915",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 40,
       "reasons": [
         "北京岗位",
@@ -1636,9 +1636,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Beijing/AI-GPU-Arch-Perf-Analysis-Intern_JR0287928",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 40,
       "reasons": [
         "北京岗位",
@@ -1728,9 +1728,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0288692",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 40,
       "reasons": [
         "北京岗位",
@@ -1840,12 +1840,12 @@
       "status": "unverified",
       "evidence": {
         "state": "unverified",
-        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Beijing/AI-GPU-Arch-Perf-Analysis-Intern_JR0288972",
-        "excerpt": "RetryError：实时详情读取失败",
+        "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/job/PRC-Beijing/AI-GPU-Arch-Perf-Analysis-Intern_JR0288972",
+        "excerpt": "职位接口 HTTP 404；不能据此认定关闭",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 40,
       "reasons": [
         "北京岗位",
@@ -1933,9 +1933,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-JingAn/XMLNAME-2027-Intern---Field-Quality-Engineer-Intern_R-10065019",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 35,
       "reasons": [
         "岗位方向：quality"
@@ -2012,12 +2012,12 @@
       "status": "unverified",
       "evidence": {
         "state": "unverified",
-        "url": "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/job/Tianjin-DAC/XMLNAME-2027-Intern---Customer-Quality-Engineer-Intern_R-10065020-1",
-        "excerpt": "职位接口 HTTP 422；不能据此认定关闭",
+        "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-DAC/XMLNAME-2027-Intern---Customer-Quality-Engineer-Intern_R-10065020-1",
+        "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 35,
       "reasons": [
         "岗位方向：quality"
@@ -2085,9 +2085,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineering-Intern_JR0288896",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 25,
       "reasons": [
         "北京岗位",
@@ -2170,9 +2170,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Operations-Research-Engineer-Intern_JR0286945",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2257,9 +2257,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-JingAn/XMLNAME-2026-Intern---Product-Marketing---DES_R-10058896-1",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2338,12 +2338,12 @@
       "status": "unverified",
       "evidence": {
         "state": "unverified",
-        "url": "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/job/Tianjin-Xinghua/XMLNAME-2026-Intern---Information-System-Engineer_R-10059867",
-        "excerpt": "职位接口 HTTP 422；不能据此认定关闭",
+        "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Xinghua/XMLNAME-2026-Intern---Information-System-Engineer_R-10059867",
+        "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2425,9 +2425,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Suzhou/XMLNAME-2027-Intern---Analog-Design-Engineer_R-10064635",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2509,9 +2509,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Suzhou/XMLNAME-2027-Intern---Analog-Design-Engineer_R-10064636",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2593,9 +2593,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/AI-Develop-Intern_R-10066739",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2675,9 +2675,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Teda/Analog-Mixed-Signal-Design-Intern_R-10066740",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2757,9 +2757,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Teda/R-D-Project-Management---Productivity-Intern_R-10066761",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2841,9 +2841,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Teda/DFT-Verification-intern_R-10066777",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -2920,12 +2920,12 @@
       "status": "unverified",
       "evidence": {
         "state": "unverified",
-        "url": "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/job/Tianjin-Teda/XMLNAME-2027-Intern---STA-agent-developer-Intern_R-10066785",
-        "excerpt": "职位接口 HTTP 422；不能据此认定关闭",
+        "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Teda/XMLNAME-2027-Intern---STA-agent-developer-Intern_R-10066785",
+        "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -3009,9 +3009,9 @@
         "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Weiwu/System---Application-Intern_R-10067316",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 15,
       "reasons": [
         "任职条件提及硕士 / 研究生"
@@ -3215,6 +3215,18 @@
             "method": "workday-live-detail",
             "checked_at": "2026-12-20T07:42:16+08:00"
           }
+        },
+        {
+          "at": "2026-12-21T08:08:02+08:00",
+          "from": "open",
+          "to": "unverified",
+          "evidence": {
+            "state": "unverified",
+            "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641426",
+            "excerpt": "RetryError：实时详情读取失败",
+            "method": "workday-detail",
+            "checked_at": "2026-12-21T08:08:02+08:00"
+          }
         }
       ],
       "source": "kla",
@@ -3227,15 +3239,15 @@
       "description": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics.   KLA's Central Engineering organization is made up of nine Centers of Excellence (CoEs) spanning disciplines like automation, motion control, sensors, platform design, and packaging. Each CoE contributes not only technical deliverables but also deep expertise, best practices, and advanced tools that elevate both what we build—and how we build it. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. 1.\tParticipate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates. 2.\tSoftware Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization. 3.\tTest Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes. 4.\tWork at least 3 full days per week, following standard company working hours. 5.\tOutstanding performance during the internship may lead to a full-time offer through campus recruitment. Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. We offer a competitive, family friendly total rewards package. We design our programs to reflect our commitment to an inclusive environment, while ensuring we provide benefits that meet the diverse needs of our employees. KLA is proud to be an equal opportunity employer.",
       "posted": "2026-09-23",
       "conditions": "Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-      "status": "open",
+      "status": "unverified",
       "evidence": {
-        "state": "open",
-        "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641426",
-        "excerpt": "官方职位接口返回 requisition=2641426；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-        "method": "workday-live-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "state": "unverified",
+        "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641426",
+        "excerpt": "RetryError：实时详情读取失败",
+        "method": "workday-detail",
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -3434,6 +3446,18 @@
             "method": "workday-detail",
             "checked_at": "2026-12-14T17:19:12+08:00"
           }
+        },
+        {
+          "at": "2026-12-21T08:08:02+08:00",
+          "from": "unverified",
+          "to": "open",
+          "evidence": {
+            "state": "open",
+            "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641428",
+            "excerpt": "官方职位接口返回 requisition=2641428；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+            "method": "workday-live-detail",
+            "checked_at": "2026-12-21T08:08:02+08:00"
+          }
         }
       ],
       "source": "kla",
@@ -3446,15 +3470,15 @@
       "description": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics.   KLA's Central Engineering organization is made up of nine Centers of Excellence (CoEs) spanning disciplines like automation, motion control, sensors, platform design, and packaging. Each CoE contributes not only technical deliverables but also deep expertise, best practices, and advanced tools that elevate both what we build—and how we build it. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. 1.\tParticipate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates. 2.\tSoftware Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization. 3.\tTest Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes. 4.\tWork at least 3 full days per week, following standard company working hours. 5.\tOutstanding performance during the internship may lead to a full-time offer through campus recruitment. Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. We offer a competitive, family friendly total rewards package. We design our programs to reflect our commitment to an inclusive environment, while ensuring we provide benefits that meet the diverse needs of our employees. KLA is proud to be an equal opportunity employer.",
       "posted": "2026-09-23",
       "conditions": "Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-      "status": "unverified",
+      "status": "open",
       "evidence": {
-        "state": "unverified",
-        "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641428",
-        "excerpt": "RetryError：实时详情读取失败",
-        "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "state": "open",
+        "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641428",
+        "excerpt": "官方职位接口返回 requisition=2641428；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+        "method": "workday-live-detail",
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -3462,7 +3486,7 @@
         "偏软件 / 芯片设计，材料专业需核对技能门槛"
       ],
       "recommended_at": "2026-10-20T17:41:50+08:00",
-      "last_confirmed_open": "2026-12-13T16:59:09+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "match_grade": "C",
       "major_eligibility": "JD存在专业或核心技能门槛冲突，不能直接视为材料专业可投",
       "major_evidence": "Minimum Qualifications 1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2. Familiar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3. Solid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4. Experience with projects related to AI / LLM / AI Agents is preferred. 5. Strong problem-solving, analytical, and debugging skills. 6. Fluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron",
@@ -3695,9 +3719,9 @@
         "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641431",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -3896,6 +3920,18 @@
             "method": "workday-detail",
             "checked_at": "2026-12-06T10:01:31+08:00"
           }
+        },
+        {
+          "at": "2026-12-21T08:08:02+08:00",
+          "from": "unverified",
+          "to": "open",
+          "evidence": {
+            "state": "open",
+            "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641432",
+            "excerpt": "官方职位接口返回 requisition=2641432；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+            "method": "workday-live-detail",
+            "checked_at": "2026-12-21T08:08:02+08:00"
+          }
         }
       ],
       "source": "kla",
@@ -3908,15 +3944,15 @@
       "description": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics.   KLA's Central Engineering organization is made up of nine Centers of Excellence (CoEs) spanning disciplines like automation, motion control, sensors, platform design, and packaging. Each CoE contributes not only technical deliverables but also deep expertise, best practices, and advanced tools that elevate both what we build—and how we build it. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. 1.\tParticipate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates. 2.\tSoftware Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization. 3.\tTest Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes. 4.\tWork at least 3 full days per week, following standard company working hours. 5.\tOutstanding performance during the internship may lead to a full-time offer through campus recruitment. Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. We offer a competitive, family friendly total rewards package. We design our programs to reflect our commitment to an inclusive environment, while ensuring we provide benefits that meet the diverse needs of our employees. KLA is proud to be an equal opportunity employer.",
       "posted": "2026-10-08",
       "conditions": "Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-      "status": "unverified",
+      "status": "open",
       "evidence": {
-        "state": "unverified",
-        "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641432",
-        "excerpt": "RetryError：实时详情读取失败",
-        "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "state": "open",
+        "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641432",
+        "excerpt": "官方职位接口返回 requisition=2641432；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+        "method": "workday-live-detail",
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -3924,7 +3960,7 @@
         "偏软件 / 芯片设计，材料专业需核对技能门槛"
       ],
       "recommended_at": "2026-10-20T17:41:50+08:00",
-      "last_confirmed_open": "2026-12-05T10:44:54+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "match_grade": "C",
       "major_eligibility": "JD存在专业或核心技能门槛冲突，不能直接视为材料专业可投",
       "major_evidence": "Minimum Qualifications 1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2. Familiar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3. Solid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4. Experience with projects related to AI / LLM / AI Agents is preferred. 5. Strong problem-solving, analytical, and debugging skills. 6. Fluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron",
@@ -4115,6 +4151,18 @@
             "method": "workday-detail",
             "checked_at": "2026-12-10T17:11:09+08:00"
           }
+        },
+        {
+          "at": "2026-12-21T08:08:02+08:00",
+          "from": "unverified",
+          "to": "open",
+          "evidence": {
+            "state": "open",
+            "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641433",
+            "excerpt": "官方职位接口返回 requisition=2641433；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+            "method": "workday-live-detail",
+            "checked_at": "2026-12-21T08:08:02+08:00"
+          }
         }
       ],
       "source": "kla",
@@ -4127,15 +4175,15 @@
       "description": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics.   KLA's Central Engineering organization is made up of nine Centers of Excellence (CoEs) spanning disciplines like automation, motion control, sensors, platform design, and packaging. Each CoE contributes not only technical deliverables but also deep expertise, best practices, and advanced tools that elevate both what we build—and how we build it. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. 1.\tParticipate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates. 2.\tSoftware Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization. 3.\tTest Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes. 4.\tWork at least 3 full days per week, following standard company working hours. 5.\tOutstanding performance during the internship may lead to a full-time offer through campus recruitment. Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. We offer a competitive, family friendly total rewards package. We design our programs to reflect our commitment to an inclusive environment, while ensuring we provide benefits that meet the diverse needs of our employees. KLA is proud to be an equal opportunity employer.",
       "posted": "2026-10-08",
       "conditions": "Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-      "status": "unverified",
+      "status": "open",
       "evidence": {
-        "state": "unverified",
-        "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641433",
-        "excerpt": "RetryError：实时详情读取失败",
-        "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "state": "open",
+        "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641433",
+        "excerpt": "官方职位接口返回 requisition=2641433；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+        "method": "workday-live-detail",
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -4143,7 +4191,7 @@
         "偏软件 / 芯片设计，材料专业需核对技能门槛"
       ],
       "recommended_at": "2026-10-20T17:41:50+08:00",
-      "last_confirmed_open": "2026-12-09T13:17:31+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "match_grade": "C",
       "major_eligibility": "JD存在专业或核心技能门槛冲突，不能直接视为材料专业可投",
       "major_evidence": "Minimum Qualifications 1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2. Familiar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3. Solid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4. Experience with projects related to AI / LLM / AI Agents is preferred. 5. Strong problem-solving, analytical, and debugging skills. 6. Fluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron",
@@ -4382,6 +4430,18 @@
             "method": "workday-detail",
             "checked_at": "2026-12-15T23:14:23+08:00"
           }
+        },
+        {
+          "at": "2026-12-21T08:08:02+08:00",
+          "from": "unverified",
+          "to": "open",
+          "evidence": {
+            "state": "open",
+            "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
+            "excerpt": "官方职位接口返回 requisition=2641434；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+            "method": "workday-live-detail",
+            "checked_at": "2026-12-21T08:08:02+08:00"
+          }
         }
       ],
       "source": "kla",
@@ -4394,15 +4454,15 @@
       "description": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics.   KLA's Central Engineering organization is made up of nine Centers of Excellence (CoEs) spanning disciplines like automation, motion control, sensors, platform design, and packaging. Each CoE contributes not only technical deliverables but also deep expertise, best practices, and advanced tools that elevate both what we build—and how we build it. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. 1.\tParticipate in company training on relevant software technologies, development tools, and processes. Provide regular work reports and updates. 2.\tSoftware Development Projects: Contribute to the rapid prototype development and testing of semiconductor equipment software for inspection, metrology and data analysis systems. Existing code analysis, refactoring and performance optimization. 3.\tTest Automation Projects: Participate in developing tools for automated testing, deployment, and operations based on CI/CD (Continuous Integration / Continuous Delivery) processes. 4.\tWork at least 3 full days per week, following standard company working hours. 5.\tOutstanding performance during the internship may lead to a full-time offer through campus recruitment. Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. We offer a competitive, family friendly total rewards package. We design our programs to reflect our commitment to an inclusive environment, while ensuring we provide benefits that meet the diverse needs of our employees. KLA is proud to be an equal opportunity employer.",
       "posted": "2026-10-08",
       "conditions": "Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
-      "status": "unverified",
+      "status": "open",
       "evidence": {
-        "state": "unverified",
-        "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
-        "excerpt": "RetryError：实时详情读取失败",
-        "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "state": "open",
+        "url": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Shanghai-China/Software-Engineering-Intern_2641434",
+        "excerpt": "官方职位接口返回 requisition=2641434；存在申请入口。Minimum Qualifications 1.\tCurrently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2.\tFamiliar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3.\tSolid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4.\tExperience with projects related to AI / LLM / AI Agents is preferred. 5.\tStrong problem-solving, analytical, and debugging skills. 6.\tFluent in English, with good communication skills, teamwork spirit, and a proactive, self-drive",
+        "method": "workday-live-detail",
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 5,
       "reasons": [
         "任职条件涉及材料 / 物理 / 化学相关方向",
@@ -4410,7 +4470,7 @@
         "偏软件 / 芯片设计，材料专业需核对技能门槛"
       ],
       "recommended_at": "2026-10-20T17:41:50+08:00",
-      "last_confirmed_open": "2026-12-14T17:19:12+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "match_grade": "C",
       "major_eligibility": "JD存在专业或核心技能门槛冲突，不能直接视为材料专业可投",
       "major_evidence": "Minimum Qualifications 1. Currently enrolled undergraduate or graduate student in Computer Science, Software Engineering, Electronics, Physics, Automation, Mathematics, or related fields. 2. Familiar with programming languages and frameworks, including but not limited to: C/C++/C#/Python/Java/JavaScript/Vue/AngularJS/PHP. 3. Solid knowledge of CS and SW engineering: DSA, multithreading, OOP, design patterns, etc. 4. Experience with projects related to AI / LLM / AI Agents is preferred. 5. Strong problem-solving, analytical, and debugging skills. 6. Fluent in English, with good communication skills, teamwork spirit, and a proactive, self-driven attitude. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron",
@@ -4467,16 +4527,16 @@
       "description": "岗位职责： 协助进行 OA 系统英文版本翻译工作； 协助进行 OA 系统问题海外支持工作； 在指导下完成简单的 OA 系统流程及数据维护。 任职要求： 学历与专业：英语专业、计算机专业； 专业知识与技能：英语专业 4 级及以上；熟悉常用办公软件，如 Word、Excel、Powerpoint；具备良好的学习能力及沟通交流能力。",
       "conditions": "任职要求： 学历与专业：英语专业、计算机专业； 专业知识与技能：英语专业 4 级及以上；熟悉常用办公软件，如 Word、Excel、Powerpoint；具备良好的学习能力及沟通交流能力。",
       "recommended_at": "2026-10-24T07:44:05+08:00",
-      "last_confirmed_open": "2026-12-20T07:42:16+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "status": "open",
       "evidence": {
         "state": "open",
         "url": "https://www.focuslight.com/vacancy_details?post_id=23586&lang=cn",
         "excerpt": "本轮官方招聘列表仍列出此职位；详情标题相符，存在该职位的官方申请指引。任职要求： 学历与专业：英语专业、计算机专业； 专业知识与技能：英语专业 4 级及以上；熟悉常用办公软件，如 Word、Excel、Powerpoint；具备良好的学习能力及沟通交流能力。",
         "method": "official-list-and-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 0,
       "reasons": [
         "半导体 / 汽车行业实习，专业资格需逐项核对"
@@ -4536,16 +4596,16 @@
       "description": "岗位职责： 协助全球采购数据与 NPI 分析； 协助 FLCH 委外业务执行、收货、发票、付款及采购异常接口。 任职要求： 学历与专业：供应链管理、英语、工业工程等相关专业； 专业知识与技能：英语专业 4 级及以上，口语优；具备良好的数据分析能力，AI 使用能力，学习能力及团队协作能力。",
       "conditions": "任职要求： 学历与专业：供应链管理、英语、工业工程等相关专业； 专业知识与技能：英语专业 4 级及以上，口语优；具备良好的数据分析能力，AI 使用能力，学习能力及团队协作能力。",
       "recommended_at": "2026-10-24T07:44:05+08:00",
-      "last_confirmed_open": "2026-12-20T07:42:16+08:00",
+      "last_confirmed_open": "2026-12-21T08:08:02+08:00",
       "status": "open",
       "evidence": {
         "state": "open",
         "url": "https://www.focuslight.com/vacancy_details?post_id=23588&lang=cn",
         "excerpt": "本轮官方招聘列表仍列出此职位；详情标题相符，存在该职位的官方申请指引。任职要求： 学历与专业：供应链管理、英语、工业工程等相关专业； 专业知识与技能：英语专业 4 级及以上，口语优；具备良好的数据分析能力，AI 使用能力，学习能力及团队协作能力。",
         "method": "official-list-and-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 0,
       "reasons": [
         "半导体 / 汽车行业实习，专业资格需逐项核对"
@@ -4624,12 +4684,12 @@
       "status": "unverified",
       "evidence": {
         "state": "unverified",
-        "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Tianjin-Weiwu/XMLNAME-2027-Intern---Facility-Student-Intern_R-10064116",
-        "excerpt": "RetryError：实时详情读取失败",
+        "url": "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/job/Tianjin-Weiwu/XMLNAME-2027-Intern---Facility-Student-Intern_R-10064116",
+        "excerpt": "职位接口 HTTP 422；不能据此认定关闭",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": 0,
       "reasons": [
         "半导体 / 汽车行业实习，专业资格需逐项核对"
@@ -4711,9 +4771,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineering-Graduate-Intern_JR0287917",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": -10,
       "reasons": [
         "任职条件提及硕士 / 研究生",
@@ -4833,9 +4893,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Compiler-Engineering-Intern_JR0287941",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": -10,
       "reasons": [
         "任职条件提及硕士 / 研究生",
@@ -4935,9 +4995,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/Software-Engineering-Intern_JR0288193",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": -10,
       "reasons": [
         "任职条件提及硕士 / 研究生",
@@ -5035,9 +5095,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Application-Development-Intern_JR0288222-1",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": -10,
       "reasons": [
         "任职条件提及硕士 / 研究生",
@@ -5160,9 +5220,9 @@
         "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0288261",
         "excerpt": "RetryError：实时详情读取失败",
         "method": "workday-detail",
-        "checked_at": "2026-12-20T07:42:16+08:00"
+        "checked_at": "2026-12-21T08:08:02+08:00"
       },
-      "last_checked": "2026-12-20T07:42:16+08:00",
+      "last_checked": "2026-12-21T08:08:02+08:00",
       "score": -10,
       "reasons": [
         "任职条件提及硕士 / 研究生",
@@ -5228,7 +5288,7 @@
       "ok": false,
       "scanned": 0,
       "candidates": 0,
-      "message": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+      "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
       "id": "focuslight",
@@ -5244,7 +5304,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8D%8A%E5%AF%BC%E4%BD%93+%E6%9D%90%E6%96%99+%E5%AE%9E%E4%B9%A0%E7%94%9F+%E6%8B%9B%E8%81%98",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5253,7 +5313,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E8%96%84%E8%86%9C+%E5%B7%A5%E8%89%BA+%E8%A1%A8%E5%BE%81+%E5%AE%9E%E4%B9%A0%E7%94%9F+%E6%8B%9B%E8%81%98",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5280,7 +5340,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E6%B1%BD%E8%BD%A6+%E6%9D%90%E6%96%99%E7%A0%94%E5%8F%91+%E5%AE%9E%E4%B9%A0%E7%94%9F+%E6%8B%9B%E8%81%98",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5289,7 +5349,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E8%BD%A6%E4%BC%81+%E6%9D%90%E6%96%99+%E5%B7%A5%E8%89%BA+%E5%AE%9E%E4%B9%A0%E7%94%9F+%E6%8B%9B%E8%81%98",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5298,7 +5358,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E6%B1%BD%E8%BD%A6+%E7%83%AD%E7%AE%A1%E7%90%86+%E7%83%AD%E4%BB%BF%E7%9C%9F+%E8%83%BD%E6%BA%90%E5%8A%A8%E5%8A%9B+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5307,7 +5367,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8A%A8%E5%8A%9B%E7%94%B5%E6%B1%A0+%E7%94%B5%E5%8C%96%E5%AD%A6+%E6%9D%90%E6%96%99+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5316,7 +5376,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E6%B1%BD%E8%BD%A6+%E5%88%B6%E9%80%A0%E5%B7%A5%E8%89%BA+%E8%B4%A8%E9%87%8F+%E6%B5%8B%E8%AF%95+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5325,7 +5385,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E6%B1%BD%E8%BD%A6+AI+%E6%9D%90%E6%96%99+%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5334,7 +5394,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6+%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6+%E5%8C%97%E6%B1%BD+%E8%94%9A%E6%9D%A5+%E6%9D%90%E6%96%99+%E5%AE%9E%E4%B9%A0",
       "ok": true,
-      "scanned": 10,
+      "scanned": 2,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5361,7 +5421,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8D%8E%E6%B5%B7%E6%B8%85%E7%A7%91+CMP+%E6%9D%90%E6%96%99+%E5%B7%A5%E8%89%BA+%E5%AE%9E%E4%B9%A0%E7%94%9F+2026",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5370,7 +5430,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E7%87%95%E4%B8%9C%E5%BE%AE+%E4%B8%AD%E8%8A%AF%E5%9B%BD%E9%99%85+%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90+%E5%8F%AF%E9%9D%A0%E6%80%A7+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5388,7 +5448,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8C%97%E6%96%B9%E5%8D%8E%E5%88%9B+PE+%E5%B7%A5%E7%A8%8B%E5%B8%88+%E5%AE%9E%E4%B9%A0%E7%94%9F+J15415",
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5397,7 +5457,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%A5%94%E9%A9%B0+%E7%94%B5%E6%B1%A0%E6%9D%90%E6%96%99+%E7%A0%94%E5%8F%91+%E5%AE%9E%E4%B9%A0%E7%94%9F+2026",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5406,7 +5466,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E6%B1%BD%E8%BD%A6+%E9%87%91%E5%B1%9E+%E9%AB%98%E5%88%86%E5%AD%90+%E6%9D%90%E6%96%99+%E5%B7%A5%E8%89%BA+%E5%8F%AF%E9%9D%A0%E6%80%A7+%E5%AE%9E%E4%B9%A0+2026",
       "ok": true,
-      "scanned": 0,
+      "scanned": 2,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5433,7 +5493,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%A5%94%E9%A9%B0+%E9%94%82%E7%A6%BB%E5%AD%90%E7%94%B5%E6%B1%A0+%E7%94%B5%E8%8A%AF%E7%A0%94%E5%8F%91+%E5%AE%9E%E4%B9%A0+219928",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5442,7 +5502,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%90%8C%E6%96%B9%E5%BE%AE%E7%94%B5%E5%AD%90+%E5%8F%AF%E9%9D%A0%E6%80%A7%E5%AE%9E%E4%B9%A0%E7%94%9F+%E6%9D%90%E6%96%99+%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90+2026",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5451,7 +5511,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8D%8A%E5%AF%BC%E4%BD%93+%E5%8F%AF%E9%9D%A0%E6%80%A7+%E6%B5%8B%E8%AF%95+%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90+%E5%AE%9E%E4%B9%A0%E7%94%9F+2026",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5478,7 +5538,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%8C%97%E6%96%B9%E5%8D%8E%E5%88%9B+PE%E5%B7%A5%E7%A8%8B%E5%B8%88+%E5%AE%9E%E4%B9%A0%E7%94%9F+J15415+%E5%B7%A5%E8%89%BA%E6%95%B0%E6%8D%AE",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5505,7 +5565,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+2026%E5%B9%B411%E6%9C%88+%E5%8D%8A%E5%AF%BC%E4%BD%93+%E6%9D%90%E6%96%99+%E8%96%84%E8%86%9C+%E6%B2%89%E7%A7%AF+%E5%88%BB%E8%9A%80+CMP+%E5%B7%A5%E8%89%BA+%E5%AE%9E%E4%B9%A0%E7%94%9F",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5532,7 +5592,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+%E5%A5%94%E9%A9%B0+%E5%AE%98%E6%96%B9+%E5%AE%9E%E4%B9%A0%E7%94%9F+%E7%94%B5%E8%8A%AF+%E7%A0%94%E5%8F%91+%E7%94%B5%E6%B1%A0%E6%9D%90%E6%96%99+2026",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5541,7 +5601,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+2026%E5%B9%B411%E6%9C%88+%E5%8D%8A%E5%AF%BC%E4%BD%93+%E5%AE%9E%E4%B9%A0+%E6%9D%90%E6%96%99+%E8%A1%A8%E5%BE%81+EBSD+SEM+%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90",
       "ok": true,
-      "scanned": 0,
+      "scanned": 10,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
@@ -5559,7 +5619,7 @@
       "id": "search",
       "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E4%BA%AC+2026%E5%B9%B411%E6%9C%88+%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6+%E7%94%B5%E6%B1%A0%E6%9D%90%E6%96%99+%E7%83%AD%E7%AE%A1%E7%90%86+%E5%B7%A5%E8%89%BA%E5%AE%9E%E4%B9%A0",
       "ok": true,
-      "scanned": 10,
+      "scanned": 0,
       "candidates": 0,
       "message": "仅发现线索；逐条访问原始职位详情核实"
     },
